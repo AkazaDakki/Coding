@@ -1,4 +1,4 @@
-## Trabajo Evaluativo Ej2
+##Practico Evaluativo Ej2
 
 
 print("Escriba su año de nacimiento: ")
