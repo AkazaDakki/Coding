@@ -23,3 +23,11 @@ if num2!=0:
 
 else:
     print("No se acepta el numero 0 para la division")
+
+#Improve
+#num1 = int(input("Por favor, ingresa un numero "))
+#num2 = int(input("Por favor, ingresa otro numero "))
+#print(f"La suma de los numeros es: {num1 + num2}")
+#print(f"La resta de los numeros es: {num1 - num2}")
+#print(f"La multiplicacion de los numeros es: {num1 * num2}")
+#print(f"La division de los numeros es: {num1 / num2}")
